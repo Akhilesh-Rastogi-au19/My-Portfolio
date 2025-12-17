@@ -1,0 +1,53 @@
+/* ===== Footer ===== */
+.footer {
+    width: 100%;
+    padding: 1.2rem 2rem;
+    background-color: #1b1919;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  /* ===== Footer Text ===== */
+  .footer p {
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: #ccc;
+    margin-bottom: 0.3rem;
+  }
+  
+  /* ===== Highlight Name ===== */
+  .footer span {
+    color: yellow;
+    font-weight: 500;
+  }
+  
+  /* ===== Social Icons ===== */
+  .footerSocials {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.3rem;
+  }
+  
+  .footerSocials a {
+    color: #ccc;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+  }
+  
+  .footerSocials a:hover {
+    color: yellow;
+    transform: translateY(-2px);
+  }
+  
+  @media screen and (max-width: 480px) {
+    .footer p {
+      font-size: 0.85rem;
+    }
+  }
+  

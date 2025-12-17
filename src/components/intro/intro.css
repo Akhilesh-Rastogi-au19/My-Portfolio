@@ -1,0 +1,129 @@
+/* ===== Intro Section ===== */
+#intro {
+    height: calc(100vh - 5rem);
+    width: 100%;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 0 2rem;
+  
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* ===== Background Image ===== */
+  .bg {
+    position: absolute;
+    top: -4rem;
+    right: 0;
+    z-index: -1;
+    height: 100vh;
+    object-fit: cover;
+    opacity: 0.85;
+  }
+  
+  /* ===== Content ===== */
+  .introContent {
+    max-width: 40rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  /* ===== Text Styles ===== */
+  .hello {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #ccc;
+    margin-bottom: 0.5rem;
+  }
+  
+  .introText {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: white;
+  }
+  
+  .introName {
+    color: yellow;
+  }
+  
+  .introPara {
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.6;
+    color: #ddd;
+    letter-spacing: 0.5px;
+    max-width: 32rem;
+  }
+  
+  /* ===== Button ===== */
+  .btn {
+    margin-top: 1.5rem;
+    width: fit-content;
+  
+    background-color: yellow;
+    color: black;
+    padding: 0.75rem 2rem;
+  
+    border: none;
+    border-radius: 2rem;
+    font-size: 1rem;
+    font-weight: 500;
+  
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: white;
+    transform: translateY(-2px);
+  }
+  
+  /* ===== Mobile Responsive ===== */
+  @media screen and (max-width: 840px) {
+    #intro {
+      justify-content: center;
+      text-align: center;
+    }
+  
+    .bg {
+      opacity: 0.3;
+      right: -50px;
+    }
+  
+    .introContent {
+      align-items: center;
+    }
+  
+    .introText {
+      font-size: 2.2rem;
+    }
+  
+    .hello {
+      font-size: 1rem;
+    }
+  
+    .introPara {
+      font-size: 0.95rem;
+    }
+  }
+  
+  .introText {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  @media screen and (max-width: 768px) {
+    #intro {
+      height: auto;
+      padding-top: 6rem;
+    }
+  
+    .bg {
+      height: 70vh;
+    }
+  }
+  
