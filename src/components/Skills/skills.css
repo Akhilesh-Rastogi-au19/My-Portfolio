@@ -42,7 +42,7 @@
   .skillBar {
     display: flex;
     align-items: flex-start;
-  
+    ;
     background: #323232;
     padding: 1.5rem;
     border-radius: 0.75rem;

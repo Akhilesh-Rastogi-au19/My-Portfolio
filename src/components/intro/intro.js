@@ -14,18 +14,13 @@ const Intro = () => {
           Website Designer
         </h1>
 
-        <p className="introPara">
-          I am a skilled web designer with experience in creating
-          modern, responsive, and visually appealing websites.
+        <p className="introPara ">
+          Hi, I'm Akhilesh Rastogi 👋 MERN Stack Developer I build scalable
+          full-stack web applications using MongoDB, Express, React & Node.js
         </p>
 
         {/* FIXED LINK */}
-        <Link
-          to="contactPage"
-          smooth={true}
-          offset={-80}
-          duration={500}
-        >
+        <Link to="contactPage" smooth={true} offset={-80} duration={500}>
           <button className="btn">Hire Me</button>
         </Link>
       </div>
